@@ -37,7 +37,7 @@ def inspector(
 
 def test_user_agent_names_the_project() -> None:
     assert user_agent(Settings()) == (
-        f"ShadowSpace/{__version__} (+https://github.com/KayraDev0/shadowspace)"
+        f"ShadowSpace/{__version__} (+https://github.com/appsec0/shadowspace)"
     )
 
 

@@ -42,7 +42,7 @@ takibi ve raporlar; isteğe bağlı Tier 2 aktif keşif. Bkz. [docs/ROADMAP.md](
 Gereksinimler: Docker ve Docker Compose v2.24 veya üzeri.
 
 ```bash
-git clone https://github.com/KayraDev0/shadowspace.git && cd shadowspace
+git clone https://github.com/appsec0/shadowspace.git && cd shadowspace
 cp .env.example .env
 # .env içindeki POSTGRES_PASSWORD değerini değiştirin (yalnızca harf ve rakam), ör.: openssl rand -hex 24
 docker compose up -d --build
@@ -82,7 +82,7 @@ ve [Git for Windows](https://git-scm.com/download/win).
 
 ```powershell
 # core.autocrlf=false satır sonlarını LF tutar (depodaki .gitattributes da bunu zorunlu kılar)
-git clone --config core.autocrlf=false https://github.com/KayraDev0/shadowspace.git
+git clone --config core.autocrlf=false https://github.com/appsec0/shadowspace.git
 cd shadowspace
 Copy-Item .env.example .env
 
@@ -404,7 +404,7 @@ Ayarlar ortam değişkenlerinden veya `.env`'den okunur; bkz. `backend/app/core/
 | `HTTP_HOST_LIMIT` | `100` | Tarama başına temas edilen en fazla host (TLS ve HTTP) |
 | `TIER2_REQUIRE_VERIFICATION` | `false` | `true`: Tier 2 yalnızca sahipliği doğrulanmış alan adlarında. `false`: doğrulama aranmaz; hedefle ilgili sorumluluk tamamen sizde |
 | `HTTP_MAX_RESPONSE_BYTES` | `5000000` | Yanıt boyutu sınırı; incelenen sayfalar burada kesilir |
-| `PROJECT_URL` | `https://github.com/KayraDev0/shadowspace` | User-Agent'ta gönderilir |
+| `PROJECT_URL` | `https://github.com/appsec0/shadowspace` | User-Agent'ta gönderilir |
 | `ALLOWED_HOSTS` | `localhost,127.0.0.1` | Kabul edilen `Host` başlıkları (DNS rebinding koruması) |
 | `POSTGRES_PASSWORD` | yok (zorunlu) | Yalnızca Docker Compose: veritabanı parolası |
 | `SHADOWSPACE_PORT` | `8080` | Yalnızca Docker Compose: `127.0.0.1` üzerindeki arayüz portu |

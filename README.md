@@ -41,7 +41,7 @@ optional Tier 2 active discovery. See [docs/ROADMAP.md](docs/ROADMAP.md).
 Requirements: Docker with Docker Compose v2.24 or newer.
 
 ```bash
-git clone https://github.com/KayraDev0/shadowspace.git && cd shadowspace
+git clone https://github.com/appsec0/shadowspace.git && cd shadowspace
 cp .env.example .env
 # Change POSTGRES_PASSWORD in .env (letters and digits only), e.g. to: openssl rand -hex 24
 docker compose up -d --build
@@ -79,7 +79,7 @@ Requirements: [Docker Desktop](https://www.docker.com/products/docker-desktop/) 
 
 ```powershell
 # core.autocrlf=false keeps LF line endings (the repo's .gitattributes enforces this as well)
-git clone --config core.autocrlf=false https://github.com/KayraDev0/shadowspace.git
+git clone --config core.autocrlf=false https://github.com/appsec0/shadowspace.git
 cd shadowspace
 Copy-Item .env.example .env
 
@@ -394,7 +394,7 @@ Settings are read from environment variables or `.env`; see `backend/app/core/co
 | `HTTP_HOST_LIMIT` | `100` | Most hosts contacted (TLS and HTTP) per investigation |
 | `TIER2_REQUIRE_VERIFICATION` | `false` | `true`: Tier 2 only on domains with verified ownership. `false`: no verification; you alone are responsible for the target |
 | `HTTP_MAX_RESPONSE_BYTES` | `5000000` | Response size limit; inspected pages are cut there |
-| `PROJECT_URL` | `https://github.com/KayraDev0/shadowspace` | Sent in the User-Agent |
+| `PROJECT_URL` | `https://github.com/appsec0/shadowspace` | Sent in the User-Agent |
 | `ALLOWED_HOSTS` | `localhost,127.0.0.1` | Accepted `Host` headers (DNS rebinding protection) |
 | `POSTGRES_PASSWORD` | none (required) | Docker Compose only: database password |
 | `SHADOWSPACE_PORT` | `8080` | Docker Compose only: UI port on `127.0.0.1` |

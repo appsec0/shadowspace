@@ -41,7 +41,7 @@ class Settings(BaseSettings):
     # Most hosts contacted (TLS and HTTP) per investigation.
     http_host_limit: int = 100
     # Sent in the User-Agent, so operators of contacted sites can find out who we are.
-    project_url: str = "https://github.com/KayraDev0/shadowspace"
+    project_url: str = "https://github.com/appsec0/shadowspace"
 
     dns_timeout_s: float = 3.0
     dns_retries: int = 1
